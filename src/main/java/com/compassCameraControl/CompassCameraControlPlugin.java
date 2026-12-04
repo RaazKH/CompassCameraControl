@@ -244,7 +244,8 @@ public class CompassCameraControlPlugin extends Plugin
 
 	private void cycleYaw(int[] yawOrder, boolean reverse)
 	{
-		int currentYaw = client.getCameraYaw();
+		// Use the target rather than the current yaw so clicks while the camera is turning still cycle
+		int currentYaw = client.getCameraYawTarget();
 		int nextYaw = reverse ? yawOrder[yawOrder.length - 1] : yawOrder[0];
 		int step = reverse ? -1 : 1;
 
@@ -288,7 +289,8 @@ public class CompassCameraControlPlugin extends Plugin
 	private void hybridSnapThenCycle(boolean reverse)
 	{
 		long nowMs = System.currentTimeMillis();
-		int currentYaw = client.getCameraYaw();
+		// Use the target rather than the current yaw so clicks while the camera is turning still cycle
+		int currentYaw = client.getCameraYawTarget();
 		int[] allowedYaws = cycleOrderToYaws();
 
 		// Check if currentYaw is in the allowed cardinal set
