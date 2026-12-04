@@ -11,7 +11,7 @@ You can cycle through cardinal directions, snap to the closest one, or snap to y
 1. If facing North, the camera will rotate to South.
 2. If facing South, it will rotate to East.
 3. If facing East, it will rotate to West.
-4. If facing any other direction, it will rotate North.
+4. If facing any other direction, it will rotate to the first direction in the cycle order (North with the default order).
 
 The process repeats when clicking the compass orb.
 
