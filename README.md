@@ -71,4 +71,4 @@ If you encounter any bugs, have suggestions for improvements, or would like to g
 
 ---
 #### Contributors
-Thanks to [LlemonDuck](https://github.com/LlemonDuck), [insizhen](https://github.com/insizhen), and [Scarcy](https://github.com/Scarcy) for their valuable code contributions.
+Thanks to [LlemonDuck](https://github.com/LlemonDuck), [insizhen](https://github.com/insizhen), [Scarcy](https://github.com/Scarcy), and [TreyDegale](https://github.com/TreyDegale) for their valuable code contributions.
